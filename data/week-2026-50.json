@@ -1,0 +1,26 @@
+{
+  "id": "2026-W50",
+  "label": "Week 50 · sample pack (made up)",
+  "scripts": [
+    {
+      "id": "w50-s1", "title": "3 ways to study that actually stick", "format": "list", "keywords": ["flashcards", "quiz", "speedrun"],
+      "languages": {
+        "en": { "hooks": ["3 ways to study that actually stick", "stop rereading your notes, do this instead", "the study trick nobody told you"], "points": ["make flashcards from your own notes", "quiz yourself before you feel ready", "do a speedrun the night before"], "cta": "try it free on TellNoOne.ai" },
+        "fr": { "title": "3 façons d’étudier qui marchent vraiment", "hooks": ["3 façons d’étudier qui marchent vraiment", "arrête de relire tes notes, fais ça à la place", "l’astuce d’étude que personne ne te donne"], "points": ["crée des flashcards à partir de tes propres notes", "fais un quiz avant de te sentir prêt", "fais un speedrun la veille de l’examen"], "cta": "essaie gratuitement sur TellNoOne.ai" },
+        "pt-BR": { "title": "3 jeitos de estudar que realmente funcionam", "hooks": ["3 jeitos de estudar que realmente funcionam", "pare de reler suas anotações, faça isto", "o truque de estudo que ninguém te contou"], "points": ["crie flashcards com as suas próprias anotações", "faça um quiz antes de se sentir pronto", "faça um speedrun na véspera da prova"], "cta": "experimente grátis no TellNoOne.ai" },
+        "ro": { "title": "3 metode de învățat care chiar funcționează", "hooks": ["3 metode de învățat care chiar funcționează", "nu mai reciti notițele, fă asta", "trucul de învățat pe care nu ți-l spune nimeni"], "points": ["fă flashcarduri din propriile notițe", "dă-ți un quiz înainte să te simți pregătit", "fă un speedrun în noaptea dinaintea examenului"], "cta": "încearcă gratuit pe TellNoOne.ai" }
+      },
+      "screens": [ { "file": "app-flashcards.png", "line": 1 }, { "file": "app-quiz.png", "line": 2 }, { "file": "app-speedrun.png", "line": 3 } ]
+    },
+    {
+      "id": "w50-s2", "title": "Why cramming fails (and what to do)", "format": "myth-bust", "keywords": ["quiz", "speedrun"],
+      "languages": {
+        "en": { "hooks": ["cramming feels productive but it is not", "you forget 70% by tomorrow, here is the fix"], "points": ["spread it over three short sessions", "test yourself instead of rereading"], "cta": "build your first quiz on TellNoOne.ai" },
+        "fr": { "hooks": ["réviser au dernier moment semble efficace, mais non", "tu oublies 70 % dès demain, voici la solution"], "points": ["répartis le travail en trois courtes séances", "teste-toi au lieu de relire"], "cta": "crée ton premier quiz sur TellNoOne.ai" },
+        "pt-BR": { "hooks": ["estudar na véspera parece produtivo, mas não é", "você esquece 70% até amanhã, veja a solução"], "points": ["divida o estudo em três sessões curtas", "teste a si mesmo em vez de reler"], "cta": "crie seu primeiro quiz no TellNoOne.ai" },
+        "ro": { "hooks": ["învățatul în ultimul moment pare productiv, dar nu e", "uiți 70% până mâine, iată soluția"], "points": ["împarte învățatul în trei sesiuni scurte", "testează-te în loc să recitești"], "cta": "fă primul tău quiz pe TellNoOne.ai" }
+      },
+      "screens": [ { "file": "app-quiz.png", "line": 2 }, { "file": "app-speedrun.png", "line": "cta" } ]
+    }
+  ]
+}

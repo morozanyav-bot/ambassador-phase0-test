@@ -1,0 +1,107 @@
+[
+ {
+  "family": "Montserrat",
+  "weights": [
+   500,
+   700,
+   800
+  ],
+  "mood": "brand sans, clean and strong",
+  "recommended": true
+ },
+ {
+  "family": "Inter",
+  "weights": [
+   400,
+   600,
+   800
+  ],
+  "mood": "neutral sans, very readable",
+  "recommended": true
+ },
+ {
+  "family": "Poppins",
+  "weights": [
+   500,
+   700
+  ],
+  "mood": "friendly rounded sans",
+  "recommended": true
+ },
+ {
+  "family": "Space Grotesk",
+  "weights": [
+   500,
+   700
+  ],
+  "mood": "techy, modern",
+  "recommended": false
+ },
+ {
+  "family": "Anton",
+  "weights": [
+   400
+  ],
+  "mood": "tall condensed headline",
+  "recommended": true
+ },
+ {
+  "family": "Bebas Neue",
+  "weights": [
+   400
+  ],
+  "mood": "condensed caps, bold titles",
+  "recommended": false
+ },
+ {
+  "family": "Archivo Black",
+  "weights": [
+   400
+  ],
+  "mood": "heavy poster sans",
+  "recommended": false
+ },
+ {
+  "family": "Lilita One",
+  "weights": [
+   400
+  ],
+  "mood": "chunky, playful",
+  "recommended": true
+ },
+ {
+  "family": "DM Serif Display",
+  "weights": [
+   400
+  ],
+  "mood": "elegant serif headline",
+  "recommended": true
+ },
+ {
+  "family": "Playfair Display",
+  "weights": [
+   500,
+   700
+  ],
+  "mood": "editorial serif",
+  "recommended": false
+ },
+ {
+  "family": "Fraunces",
+  "weights": [
+   500,
+   800
+  ],
+  "mood": "soft, warm serif",
+  "recommended": false
+ },
+ {
+  "family": "Caveat",
+  "weights": [
+   500,
+   700
+  ],
+  "mood": "handwritten notes",
+  "recommended": true
+ }
+]

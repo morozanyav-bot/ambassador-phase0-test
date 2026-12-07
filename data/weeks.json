@@ -1,0 +1,14 @@
+{
+ "weeks": [
+  {
+   "id": "2026-W51",
+   "label": "Week 51 · sample pack 2 (made up)",
+   "file": "week-2026-51.json"
+  },
+  {
+   "id": "2026-W50",
+   "label": "Week 50 · sample pack (made up)",
+   "file": "week-2026-50.json"
+  }
+ ]
+}
