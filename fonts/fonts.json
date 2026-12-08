@@ -111,5 +111,13 @@
   ],
   "mood": "ultra-heavy poster sans (WORST / BEST look)",
   "recommended": false
+ },
+ {
+  "family": "Metropolis",
+  "weights": [
+   500
+  ],
+  "mood": "clean geometric sans (WORST / BEST labels; Unlicense / public domain, not OFL)",
+  "recommended": false
  }
 ]

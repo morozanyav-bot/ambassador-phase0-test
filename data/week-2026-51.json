@@ -24,7 +24,21 @@
       "Do a speedrun of the weak spots, 5 minutes each"
      ],
      "cta": "Try it free on TellNoOne.ai",
-     "title": "Exam week without the panic"
+     "title": "Exam week without the panic",
+     "rounds": [
+      {
+       "worst": "studying at 2 am",
+       "best": "studying with flashcards"
+      },
+      {
+       "worst": "reading it all twice",
+       "best": "quizzing yourself out loud"
+      },
+      {
+       "worst": "cramming the whole lesson",
+       "best": "a 5 minute speedrun"
+      }
+     ]
     },
     "fr": {
      "hooks": [
