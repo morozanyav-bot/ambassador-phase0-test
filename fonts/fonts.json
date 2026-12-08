@@ -103,5 +103,13 @@
   ],
   "mood": "handwritten notes",
   "recommended": true
+ },
+ {
+  "family": "Bowlby One",
+  "weights": [
+   400
+  ],
+  "mood": "ultra-heavy poster sans (WORST / BEST look)",
+  "recommended": false
  }
 ]
