@@ -81,9 +81,10 @@
   "family": "Playfair Display",
   "weights": [
    500,
-   700
+   700,
+   900
   ],
-  "mood": "editorial serif",
+  "mood": "editorial serif (900 = the Sticky sums caption look)",
   "recommended": false
  },
  {
@@ -103,6 +104,14 @@
   ],
   "mood": "handwritten notes",
   "recommended": true
+ },
+ {
+  "family": "Kalam",
+  "weights": [
+   700
+  ],
+  "mood": "marker handwriting (Sticky sums note text)",
+  "recommended": false
  },
  {
   "family": "Bowlby One",

@@ -38,6 +38,12 @@
        "worst": "cramming the whole lesson",
        "best": "a 5 minute speedrun"
       }
+     ],
+
+     "sums": [
+      ["flashcards", "past papers", "a plan"],
+      ["flashcards", "past papers", "quizzes", "a plan"],
+      ["flashcards", "past papers", "quizzes", "speedruns", "exam ready"]
      ]
     },
     "fr": {
