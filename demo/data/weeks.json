@@ -1,0 +1,9 @@
+{
+ "weeks": [
+  {
+   "id": "demo-week",
+   "label": "This week’s scripts",
+   "file": "week-demo.json"
+  }
+ ]
+}

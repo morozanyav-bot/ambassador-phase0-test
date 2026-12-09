@@ -1,0 +1,613 @@
+{
+ "id": "demo-week",
+ "label": "This week’s scripts",
+ "shared": {
+  "en": {
+   "rounds": [
+    {
+     "worst": "studying at 2 am",
+     "best": "using flashcards"
+    },
+    {
+     "worst": "reading it all twice",
+     "best": "quizzing yourself"
+    },
+    {
+     "worst": "cramming it all",
+     "best": "a 5 minute speedrun"
+    }
+   ],
+   "sums": [
+    [
+     "flashcards",
+     "past papers",
+     "a plan"
+    ],
+    [
+     "flashcards",
+     "past papers",
+     "quizzes",
+     "a plan"
+    ],
+    [
+     "flashcards",
+     "past papers",
+     "quizzes",
+     "speedruns",
+     "exam ready"
+    ]
+   ],
+   "methods": [
+    [
+     "Blurting method",
+     "Feynman technique",
+     "Quiz"
+    ],
+    [
+     "Active recall",
+     "Color-coded notes",
+     "Flashcards"
+    ],
+    [
+     "Pomodoro technique",
+     "3-2-1 method",
+     "Speedrun"
+    ]
+   ],
+   "habits": [
+    {
+     "title": "Temptation bundling",
+     "text": "Pair studying with something you love, like a favorite drink or playlist you only get while studying. Your brain starts to link the hard thing with a reward."
+    },
+    {
+     "title": "Pretesting",
+     "text": "Before you study a topic, try answering questions about it, even if you have no idea. Your brain gets primed to notice the answers when you finally read them."
+    },
+    {
+     "title": "Reverse outlining",
+     "text": "After reading a chapter, write the outline from memory. It shows you at once which parts you understood and which you only skimmed."
+    },
+    {
+     "title": "Delayed self-check",
+     "text": "Test yourself the next day instead of right after studying. Right after, everything feels familiar. A day later shows your real level."
+    },
+    {
+     "title": "Write the exam",
+     "text": "Create the test questions yourself, as if you were the teacher. Choosing what is worth asking shows you what matters most."
+    }
+   ],
+   "quiz": {
+    "title": "only smart people\ncan answer these\nbiology questions",
+    "answers": [
+     "Liver",
+     "Kidney",
+     "Vitamin D",
+     "Aorta"
+    ],
+    "comment": "comment your score.\nbe honest",
+    "cta": "i made my flashcards\nhere, check it out:",
+    "search": "TellNoOne.ai"
+   },
+   "week": {
+    "intro": "THE RIGHT WAY TO\nUSE AI TO GET A 4.0",
+    "fast": "FAST",
+    "slow": "SLOW",
+    "search": "TellNoOne.ai"
+   }
+  },
+  "fr": {
+   "rounds": [
+    {
+     "worst": "réviser à 2 h du mat",
+     "best": "les flashcards"
+    },
+    {
+     "worst": "tout relire 2 fois",
+     "best": "s'auto-interroger"
+    },
+    {
+     "worst": "tout bachoter",
+     "best": "un speedrun de 5 min"
+    }
+   ],
+   "sums": [
+    [
+     "flashcards",
+     "annales",
+     "un plan"
+    ],
+    [
+     "flashcards",
+     "annales",
+     "quiz",
+     "un plan"
+    ],
+    [
+     "flashcards",
+     "annales",
+     "quiz",
+     "speedruns",
+     "prêt pour l’exam"
+    ]
+   ],
+   "methods": [
+    [
+     "Méthode du blurting",
+     "Technique Feynman",
+     "Quiz"
+    ],
+    [
+     "Rappel actif",
+     "Notes en couleurs",
+     "Flashcards"
+    ],
+    [
+     "Technique Pomodoro",
+     "Méthode 3-2-1",
+     "Speedrun"
+    ]
+   ],
+   "habits": [
+    {
+     "title": "Récompense liée",
+     "text": "Associe les révisions à quelque chose que tu aimes, comme une boisson ou une playlist réservée à ces moments. Ton cerveau relie le difficile à une récompense."
+    },
+    {
+     "title": "Pré-test",
+     "text": "Avant de réviser un sujet, essaie de répondre aux questions, même sans savoir. Ton cerveau est prêt à repérer les réponses quand tu les lis enfin."
+    },
+    {
+     "title": "Plan inversé",
+     "text": "Après un chapitre, écris le plan de mémoire. Tu vois tout de suite ce que tu as compris et ce que tu as seulement survolé."
+    },
+    {
+     "title": "Contrôle différé",
+     "text": "Teste-toi le lendemain plutôt que juste après. Juste après, tout semble familier. Un jour plus tard montre ton vrai niveau."
+    },
+    {
+     "title": "Écris l'examen",
+     "text": "Crée toi-même les questions, comme si tu étais le prof. Choisir ce qui vaut la peine d’être demandé montre ce qui compte le plus."
+    }
+   ],
+   "quiz": {
+    "title": "seuls les génies\npeuvent répondre\naux questions de bio",
+    "answers": [
+     "Foie",
+     "Rein",
+     "Vitamine D",
+     "Aorte"
+    ],
+    "comment": "écris ton score.\nsois honnête",
+    "cta": "j'ai fait mes flashcards\nici, regarde :",
+    "search": "TellNoOne.ai"
+   },
+   "week": {
+    "intro": "LA BONNE FAÇON\nD'UTILISER L'IA POUR\nAVOIR 18/20",
+    "fast": "RAPIDE",
+    "slow": "LENT",
+    "search": "TellNoOne.ai"
+   }
+  },
+  "pt-BR": {
+   "rounds": [
+    {
+     "worst": "estudar às 2 da manhã",
+     "best": "usar flashcards"
+    },
+    {
+     "worst": "ler tudo 2 vezes",
+     "best": "se testar"
+    },
+    {
+     "worst": "decorar tudo",
+     "best": "um speedrun de 5 min"
+    }
+   ],
+   "sums": [
+    [
+     "flashcards",
+     "provas antigas",
+     "um plano"
+    ],
+    [
+     "flashcards",
+     "provas antigas",
+     "quizzes",
+     "um plano"
+    ],
+    [
+     "flashcards",
+     "provas antigas",
+     "quizzes",
+     "speedruns",
+     "pronto pra prova"
+    ]
+   ],
+   "methods": [
+    [
+     "Método do blurting",
+     "Técnica Feynman",
+     "Quiz"
+    ],
+    [
+     "Recordação ativa",
+     "Notas coloridas",
+     "Flashcards"
+    ],
+    [
+     "Técnica Pomodoro",
+     "Método 3-2-1",
+     "Speedrun"
+    ]
+   ],
+   "habits": [
+    {
+     "title": "Recompensa junto",
+     "text": "Una o estudo a algo que você ama, como uma bebida ou playlist só para esses momentos. Seu cérebro liga o difícil a uma recompensa."
+    },
+    {
+     "title": "Pré-teste",
+     "text": "Antes de estudar um tema, tente responder perguntas sobre ele, mesmo sem saber. Seu cérebro fica pronto para notar as respostas quando você ler."
+    },
+    {
+     "title": "Roteiro reverso",
+     "text": "Depois de ler um capítulo, escreva o roteiro de memória. Você vê na hora o que entendeu e o que só passou o olho."
+    },
+    {
+     "title": "Checagem adiada",
+     "text": "Teste-se no dia seguinte, não logo depois de estudar. Logo depois tudo parece familiar. Um dia depois mostra seu nível real."
+    },
+    {
+     "title": "Escreva a prova",
+     "text": "Crie você mesmo as perguntas, como se fosse o professor. Escolher o que vale perguntar mostra o que mais importa."
+    }
+   ],
+   "quiz": {
+    "title": "só gênios\nconseguem responder\nessas perguntas de biologia",
+    "answers": [
+     "Fígado",
+     "Rim",
+     "Vitamina D",
+     "Aorta"
+    ],
+    "comment": "comenta sua pontuação.\nseja sincero",
+    "cta": "fiz meus flashcards\naqui, dá uma olhada:",
+    "search": "TellNoOne.ai"
+   },
+   "week": {
+    "intro": "O JEITO CERTO DE\nUSAR IA PARA TIRAR 10",
+    "fast": "RÁPIDO",
+    "slow": "LENTO",
+    "search": "TellNoOne.ai"
+   }
+  },
+  "ro": {
+   "rounds": [
+    {
+     "worst": "învățat la 2 noaptea",
+     "best": "cu flashcards"
+    },
+    {
+     "worst": "citit tot de 2 ori",
+     "best": "te testezi singur"
+    },
+    {
+     "worst": "tocit tot",
+     "best": "speedrun de 5 minute"
+    }
+   ],
+   "sums": [
+    [
+     "flashcards",
+     "teste vechi",
+     "un plan"
+    ],
+    [
+     "flashcards",
+     "teste vechi",
+     "quizuri",
+     "un plan"
+    ],
+    [
+     "flashcards",
+     "teste vechi",
+     "quizuri",
+     "speedruns",
+     "gata de examen"
+    ]
+   ],
+   "methods": [
+    [
+     "Metoda blurting",
+     "Tehnica Feynman",
+     "Quiz"
+    ],
+    [
+     "Reamintire activă",
+     "Notițe colorate",
+     "Flashcards"
+    ],
+    [
+     "Tehnica Pomodoro",
+     "Metoda 3-2-1",
+     "Speedrun"
+    ]
+   ],
+   "habits": [
+    {
+     "title": "Recompensă alăturată",
+     "text": "Leagă învățatul de ceva ce îți place, ca o băutură sau o playlist doar pentru aceste momente. Creierul asociază lucrul greu cu o recompensă."
+    },
+    {
+     "title": "Pretest",
+     "text": "Înainte să înveți un subiect, încearcă să răspunzi la întrebări, chiar dacă nu știi. Creierul e pregătit să observe răspunsurile când le citești."
+    },
+    {
+     "title": "Schiță inversă",
+     "text": "După un capitol, scrie schița din memorie. Vezi imediat ce ai înțeles și ce ai citit doar în fugă."
+    },
+    {
+     "title": "Verificare amânată",
+     "text": "Testează-te a doua zi, nu imediat după învățat. Imediat după, totul pare cunoscut. O zi mai târziu arată nivelul real."
+    },
+    {
+     "title": "Scrie examenul",
+     "text": "Creează tu întrebările, ca și cum ai fi profesorul. Alegerea a ceea ce merită întrebat arată ce contează cel mai mult."
+    }
+   ],
+   "quiz": {
+    "title": "doar geniile\npot răspunde la\naceste întrebări de biologie",
+    "answers": [
+     "Ficat",
+     "Rinichi",
+     "Vitamina D",
+     "Aorta"
+    ],
+    "comment": "scrie scorul tău.\nfii sincer",
+    "cta": "mi-am făcut flashcards\naici, uită-te:",
+    "search": "TellNoOne.ai"
+   },
+   "week": {
+    "intro": "MODUL CORECT DE\nA FOLOSI AI PENTRU 10",
+    "fast": "RAPID",
+    "slow": "LENT",
+    "search": "TellNoOne.ai"
+   }
+  }
+ },
+ "scripts": [
+  {
+   "id": "demo-a",
+   "format": "talking head · matches the demo video",
+   "keywords": [
+    "editing",
+    "videos"
+   ],
+   "screens": [
+    {
+     "file": "app-flashcards.png",
+     "line": 2
+    },
+    {
+     "file": "app-speedrun.png",
+     "line": 3
+    }
+   ],
+   "languages": {
+    "en": {
+     "title": "Your first edit (the demo video)",
+     "hooks": [
+      "Hello everyone! This is test video",
+      "Hello everyone, this is my test video",
+      "Hello everyone! Let's test this video"
+     ],
+     "points": [
+      "and I want to see how my Claude Code works",
+      "If it works good, that means I will reduce my editing time up to god knows how many times",
+      "and that means I can create even more videos that I'm doing right now and this is important because I want to be popular on instagram and tiktok to build my community"
+     ],
+     "cta": "So let's see how Claude Code is editing."
+    },
+    "fr": {
+     "title": "Ton premier montage (la vidéo démo)",
+     "hooks": [
+      "Bonjour à tous ! Ceci est une vidéo de test",
+      "Bonjour à tous, voici ma vidéo de test",
+      "Bonjour à tous ! Testons cette vidéo"
+     ],
+     "points": [
+      "et je veux voir comment fonctionne mon Claude Code",
+      "Si ça marche bien, je réduirai mon temps de montage, qui sait de combien de fois",
+      "et je pourrai créer encore plus de vidéos, et c’est important parce que je veux devenir populaire sur Instagram et TikTok pour bâtir ma communauté"
+     ],
+     "cta": "Alors voyons comment Claude Code monte."
+    },
+    "pt-BR": {
+     "title": "Sua primeira edição (o vídeo demo)",
+     "hooks": [
+      "Olá pessoal! Este é um vídeo de teste",
+      "Olá pessoal, este é o meu vídeo de teste",
+      "Olá pessoal! Vamos testar este vídeo"
+     ],
+     "points": [
+      "e quero ver como o meu Claude Code funciona",
+      "Se funcionar bem, vou reduzir meu tempo de edição sabe-se lá quantas vezes",
+      "e posso criar ainda mais vídeos, e isso é importante porque quero ficar popular no Instagram e no TikTok para construir minha comunidade"
+     ],
+     "cta": "Então vamos ver como o Claude Code edita."
+    },
+    "ro": {
+     "title": "Prima ta editare (videoclipul demo)",
+     "hooks": [
+      "Salut tuturor! Acesta este un videoclip de test",
+      "Salut tuturor, acesta este videoclipul meu de test",
+      "Salut tuturor! Hai să testăm acest videoclip"
+     ],
+     "points": [
+      "și vreau să văd cum funcționează Claude Code",
+      "Dacă merge bine, îmi voi reduce timpul de editare de nu știu câte ori",
+      "și voi putea crea și mai multe videoclipuri, iar asta e important pentru că vreau să devin popular pe Instagram și TikTok ca să-mi construiesc comunitatea"
+     ],
+     "cta": "Să vedem cum editează Claude Code."
+    }
+   }
+  },
+  {
+   "id": "demo-b",
+   "format": "list · 3 points",
+   "keywords": [
+    "flashcards",
+    "quiz",
+    "speedrun"
+   ],
+   "screens": [
+    {
+     "file": "app-flashcards.png",
+     "line": 2
+    },
+    {
+     "file": "app-quiz.png",
+     "line": 3
+    },
+    {
+     "file": "app-speedrun.png",
+     "line": "cta"
+    }
+   ],
+   "languages": {
+    "en": {
+     "title": "Exam week without the panic",
+     "hooks": [
+      "Exam week without the panic",
+      "Nobody tells you how to start studying",
+      "Start your revision in 10 minutes"
+     ],
+     "points": [
+      "Put everything you need to know in one place",
+      "Turn it into flashcards and quiz yourself out loud",
+      "Do a speedrun of the weak spots, 5 minutes each"
+     ],
+     "cta": "Try it free on TellNoOne.ai"
+    },
+    "fr": {
+     "title": "La semaine d'exams sans la panique",
+     "hooks": [
+      "La semaine d'exams sans la panique",
+      "Personne ne t'explique comment commencer à réviser",
+      "Commence tes révisions en 10 minutes"
+     ],
+     "points": [
+      "Mets tout ce que tu dois savoir au même endroit",
+      "Transforme-le en flashcards et interroge-toi à voix haute",
+      "Fais un speedrun de tes points faibles, 5 minutes chacun"
+     ],
+     "cta": "Essaie-le gratuitement sur TellNoOne.ai"
+    },
+    "pt-BR": {
+     "title": "Semana de provas sem pânico",
+     "hooks": [
+      "Semana de provas sem pânico",
+      "Ninguém te ensina a começar a estudar",
+      "Comece a revisar em 10 minutos"
+     ],
+     "points": [
+      "Coloque tudo o que você precisa saber num só lugar",
+      "Transforme em flashcards e se teste em voz alta",
+      "Faça um speedrun dos pontos fracos, 5 minutos cada"
+     ],
+     "cta": "Teste grátis no TellNoOne.ai"
+    },
+    "ro": {
+     "title": "Săptămâna examenelor fără panică",
+     "hooks": [
+      "Săptămâna examenelor fără panică",
+      "Nimeni nu-ți spune cum să începi să înveți",
+      "Începe recapitularea în 10 minute"
+     ],
+     "points": [
+      "Pune tot ce trebuie să știi într-un singur loc",
+      "Transformă totul în flashcards și testează-te cu voce tare",
+      "Fă un speedrun pe punctele slabe, 5 minute fiecare"
+     ],
+     "cta": "Încearcă gratuit pe TellNoOne.ai"
+    }
+   }
+  },
+  {
+   "id": "demo-c",
+   "format": "list · 3 points",
+   "keywords": [
+    "quiz",
+    "flashcards"
+   ],
+   "screens": [
+    {
+     "file": "app-quiz.png",
+     "line": 1
+    },
+    {
+     "file": "app-flashcards.png",
+     "line": 3
+    }
+   ],
+   "languages": {
+    "en": {
+     "title": "Study less, remember more",
+     "hooks": [
+      "Study less, remember more",
+      "Stop rereading your notes",
+      "The 15 minute study trick"
+     ],
+     "points": [
+      "Test yourself before you feel ready",
+      "Come back to it tomorrow, not tonight",
+      "Turn every mistake into a new flashcard"
+     ],
+     "cta": "Make your first quiz on TellNoOne.ai"
+    },
+    "fr": {
+     "title": "Révise moins, retiens plus",
+     "hooks": [
+      "Révise moins, retiens plus",
+      "Arrête de relire tes notes",
+      "L'astuce de révision en 15 minutes"
+     ],
+     "points": [
+      "Teste-toi avant de te sentir prêt",
+      "Reviens dessus demain, pas ce soir",
+      "Transforme chaque erreur en nouvelle flashcard"
+     ],
+     "cta": "Fais ton premier quiz sur TellNoOne.ai"
+    },
+    "pt-BR": {
+     "title": "Estude menos, lembre mais",
+     "hooks": [
+      "Estude menos, lembre mais",
+      "Pare de reler suas anotações",
+      "O truque de estudo de 15 minutos"
+     ],
+     "points": [
+      "Teste-se antes de se sentir pronto",
+      "Volte a isso amanhã, não hoje à noite",
+      "Transforme cada erro em um novo flashcard"
+     ],
+     "cta": "Faça seu primeiro quiz no TellNoOne.ai"
+    },
+    "ro": {
+     "title": "Învață mai puțin, ține minte mai mult",
+     "hooks": [
+      "Învață mai puțin, ține minte mai mult",
+      "Nu-ți mai reciti notițele",
+      "Trucul de învățat de 15 minute"
+     ],
+     "points": [
+      "Testează-te înainte să te simți pregătit",
+      "Reia mâine, nu diseară",
+      "Transformă fiecare greșeală într-un flashcard nou"
+     ],
+     "cta": "Fă-ți primul quiz pe TellNoOne.ai"
+    }
+   }
+  }
+ ]
+}
