@@ -1,0 +1,174 @@
+{
+ "id": "2026-W51",
+ "label": "Week 51 · sample pack 2 (made up)",
+ "scripts": [
+  {
+   "id": "26w51-a",
+   "title": "Exam week without the panic",
+   "format": "list",
+   "keywords": [
+    "flashcards",
+    "quiz",
+    "speedrun"
+   ],
+   "languages": {
+    "en": {
+     "hooks": [
+      "Exam week without the panic",
+      "Nobody tells you how to start studying",
+      "Start your revision in 10 minutes"
+     ],
+     "points": [
+      "Dump everything you need to know into one place",
+      "Turn it into flashcards and quiz yourself out loud",
+      "Do a speedrun of the weak spots, 5 minutes each"
+     ],
+     "cta": "Try it free on TellNoOne.ai",
+     "title": "Exam week without the panic",
+     "rounds": [
+      {
+       "worst": "studying at 2 am",
+       "best": "studying with flashcards"
+      },
+      {
+       "worst": "reading it all twice",
+       "best": "quizzing yourself out loud"
+      },
+      {
+       "worst": "cramming the whole lesson",
+       "best": "a 5 minute speedrun"
+      }
+     ],
+
+     "sums": [
+      ["flashcards", "past papers", "a plan"],
+      ["flashcards", "past papers", "quizzes", "a plan"],
+      ["flashcards", "past papers", "quizzes", "speedruns", "exam ready"]
+     ]
+    },
+    "fr": {
+     "hooks": [
+      "La semaine d'exams sans la panique",
+      "Personne ne t'explique comment commencer à réviser",
+      "Commence tes révisions en 10 minutes"
+     ],
+     "points": [
+      "Mets tout ce que tu dois savoir au même endroit",
+      "Transforme-le en flashcards et interroge-toi à voix haute",
+      "Fais un speedrun de tes points faibles, 5 minutes chacun"
+     ],
+     "cta": "Essaie-le gratuitement sur TellNoOne.ai",
+     "title": "La semaine d'exams sans la panique"
+    },
+    "pt-BR": {
+     "hooks": [
+      "Semana de provas sem pânico",
+      "Ninguém te ensina a começar a estudar",
+      "Comece a revisar em 10 minutos"
+     ],
+     "points": [
+      "Joga tudo o que você precisa saber num lugar só",
+      "Transforma em flashcards e se testa em voz alta",
+      "Faz um speedrun dos pontos fracos, 5 minutos cada"
+     ],
+     "cta": "Testa grátis no TellNoOne.ai",
+     "title": "Semana de provas sem pânico"
+    },
+    "ro": {
+     "hooks": [
+      "Săptămâna examenelor fără panică",
+      "Nimeni nu-ți spune cum să începi să înveți",
+      "Începe recapitularea în 10 minute"
+     ],
+     "points": [
+      "Pune tot ce trebuie să știi într-un singur loc",
+      "Transformă totul în flashcards și testează-te cu voce tare",
+      "Fă un speedrun pe punctele slabe, câte 5 minute fiecare"
+     ],
+     "cta": "Încearcă gratis pe TellNoOne.ai",
+     "title": "Săptămâna examenelor fără panică"
+    }
+   },
+   "screens": [
+    {
+     "file": "app-flashcards.png",
+     "line": 2
+    },
+    {
+     "file": "app-speedrun.png",
+     "line": 3
+    }
+   ]
+  },
+  {
+   "id": "26w51-b",
+   "title": "Study group but make it a game",
+   "format": "list",
+   "keywords": [
+    "quizzes",
+    "speedrun",
+    "friends"
+   ],
+   "languages": {
+    "en": {
+     "hooks": [
+      "Study group but make it a game",
+      "The quizzes your friends will actually do"
+     ],
+     "points": [
+      "Send your friends a quiz you made from your own notes",
+      "Compare scores, loser buys the coffee",
+      "Make a speedrun for the whole class"
+     ],
+     "cta": "Make your first quiz on TellNoOne.ai",
+     "title": "Study group but make it a game"
+    },
+    "fr": {
+     "hooks": [
+      "Un groupe de révision, mais en mode jeu",
+      "Les quizzes que tes potes vont vraiment faire"
+     ],
+     "points": [
+      "Envoie à tes potes un quiz fait à partir de tes propres notes",
+      "Comparez vos scores, le perdant paie le café",
+      "Crée un speedrun pour toute la classe"
+     ],
+     "cta": "Crée ton premier quiz sur TellNoOne.ai",
+     "title": "Un groupe de révision, mais en mode jeu"
+    },
+    "pt-BR": {
+     "hooks": [
+      "Grupo de estudo, só que em forma de jogo",
+      "Os quizzes que seus amigos vão fazer de verdade"
+     ],
+     "points": [
+      "Manda pros seus amigos um quiz feito com as suas anotações",
+      "Comparem as notas, quem perder paga o café",
+      "Cria um speedrun pra turma toda"
+     ],
+     "cta": "Cria seu primeiro quiz no TellNoOne.ai",
+     "title": "Grupo de estudo, só que em forma de jogo"
+    },
+    "ro": {
+     "hooks": [
+      "Grup de studiu, dar transformat în joc",
+      "Quizzes pe care prietenii tăi chiar o să le facă"
+     ],
+     "points": [
+      "Trimite-le prietenilor un quiz făcut din notițele tale",
+      "Comparați scorurile, cine pierde dă cafeaua",
+      "Fă un speedrun pentru toată clasa"
+     ],
+     "cta": "Fă-ți primul quiz pe TellNoOne.ai",
+     "title": "Grup de studiu, dar transformat în joc"
+    }
+   },
+   "screens": [
+    {
+     "file": "app-quiz.png",
+     "line": 1
+    }
+   ]
+  }
+ ]
+}

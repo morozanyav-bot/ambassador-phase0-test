@@ -1,0 +1,15 @@
+{
+ "id": "quiz-list",
+ "rec": true,
+ "pics": [
+  {
+   "path": [
+    "logo",
+    "img"
+   ],
+   "file": "logo.png"
+  }
+ ],
+ "script": [],
+ "heard": []
+}
