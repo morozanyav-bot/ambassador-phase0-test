@@ -1,0 +1,295 @@
+{
+ "id": "week-plan",
+ "rec": false,
+ "pics": [
+  {
+   "path": [
+    "pics",
+    0,
+    "img"
+   ],
+   "file": "9EE19127.png"
+  },
+  {
+   "path": [
+    "pics",
+    1,
+    "img"
+   ],
+   "file": "A81122EE.png"
+  },
+  {
+   "path": [
+    "pics",
+    2,
+    "img"
+   ],
+   "file": "D727907D.png"
+  },
+  {
+   "path": [
+    "pics",
+    3,
+    "img"
+   ],
+   "file": "45A7746B.png"
+  },
+  {
+   "path": [
+    "pics",
+    4,
+    "img"
+   ],
+   "file": "5C41D88D.png"
+  },
+  {
+   "path": [
+    "pics",
+    5,
+    "img"
+   ],
+   "file": "9E058A21.png"
+  }
+ ],
+ "script": [
+  "and you will be the best prepared in your class",
+  "by the way all of these flashcards",
+  "quizzes and speedruns I'm doing at",
+  "TellNoOne.ai",
+  "it's a study website that helps you actually learn",
+  "not cheat which is important",
+  "and you've got to check it out yourself"
+ ],
+ "heard": [
+  {
+   "text": "and",
+   "start": 13.9,
+   "end": 14.06
+  },
+  {
+   "text": "you",
+   "start": 14.11,
+   "end": 14.27
+  },
+  {
+   "text": "will",
+   "start": 14.33,
+   "end": 14.54
+  },
+  {
+   "text": "be",
+   "start": 14.59,
+   "end": 14.7
+  },
+  {
+   "text": "the",
+   "start": 14.75,
+   "end": 14.91
+  },
+  {
+   "text": "best",
+   "start": 14.97,
+   "end": 15.18
+  },
+  {
+   "text": "prepared",
+   "start": 15.23,
+   "end": 15.66
+  },
+  {
+   "text": "in",
+   "start": 15.71,
+   "end": 15.82
+  },
+  {
+   "text": "your",
+   "start": 15.87,
+   "end": 16.09
+  },
+  {
+   "text": "class",
+   "start": 16.14,
+   "end": 16.41
+  },
+  {
+   "text": "by",
+   "start": 16.47,
+   "end": 16.56
+  },
+  {
+   "text": "the",
+   "start": 16.61,
+   "end": 16.76
+  },
+  {
+   "text": "way",
+   "start": 16.81,
+   "end": 16.96
+  },
+  {
+   "text": "all",
+   "start": 17.01,
+   "end": 17.15
+  },
+  {
+   "text": "of",
+   "start": 17.2,
+   "end": 17.3
+  },
+  {
+   "text": "these",
+   "start": 17.35,
+   "end": 17.6
+  },
+  {
+   "text": "flashcards",
+   "start": 17.65,
+   "end": 18.14
+  },
+  {
+   "text": "quizzes",
+   "start": 18.2,
+   "end": 18.49
+  },
+  {
+   "text": "and",
+   "start": 18.53,
+   "end": 18.65
+  },
+  {
+   "text": "speedruns",
+   "start": 18.69,
+   "end": 19.06
+  },
+  {
+   "text": "I'm",
+   "start": 19.11,
+   "end": 19.23
+  },
+  {
+   "text": "doing",
+   "start": 19.27,
+   "end": 19.48
+  },
+  {
+   "text": "at",
+   "start": 19.52,
+   "end": 19.6
+  },
+  {
+   "text": "TellNoOne.ai",
+   "start": 19.63,
+   "end": 19.93
+  },
+  {
+   "text": "it's",
+   "start": 19.97,
+   "end": 20.22
+  },
+  {
+   "text": "a",
+   "start": 20.29,
+   "end": 20.35
+  },
+  {
+   "text": "study",
+   "start": 20.42,
+   "end": 20.74
+  },
+  {
+   "text": "website",
+   "start": 20.8,
+   "end": 21.25
+  },
+  {
+   "text": "that",
+   "start": 21.32,
+   "end": 21.57
+  },
+  {
+   "text": "helps",
+   "start": 21.64,
+   "end": 21.96
+  },
+  {
+   "text": "you",
+   "start": 22.02,
+   "end": 22.22
+  },
+  {
+   "text": "actually",
+   "start": 22.28,
+   "end": 22.8
+  },
+  {
+   "text": "learn",
+   "start": 22.86,
+   "end": 23.18
+  },
+  {
+   "text": "not",
+   "start": 23.23,
+   "end": 23.4
+  },
+  {
+   "text": "cheat",
+   "start": 23.46,
+   "end": 23.74
+  },
+  {
+   "text": "which",
+   "start": 23.8,
+   "end": 24.08
+  },
+  {
+   "text": "is",
+   "start": 24.14,
+   "end": 24.25
+  },
+  {
+   "text": "important",
+   "start": 24.31,
+   "end": 24.82
+  },
+  {
+   "text": "and",
+   "start": 24.87,
+   "end": 24.99
+  },
+  {
+   "text": "you've",
+   "start": 25.04,
+   "end": 25.29
+  },
+  {
+   "text": "got",
+   "start": 25.33,
+   "end": 25.46
+  },
+  {
+   "text": "to",
+   "start": 25.5,
+   "end": 25.59
+  },
+  {
+   "text": "check",
+   "start": 25.63,
+   "end": 25.84
+  },
+  {
+   "text": "it",
+   "start": 25.89,
+   "end": 25.97
+  },
+  {
+   "text": "out",
+   "start": 26.01,
+   "end": 26.14
+  },
+  {
+   "text": "yourself",
+   "start": 26.18,
+   "end": 26.52
+  }
+ ]
+}

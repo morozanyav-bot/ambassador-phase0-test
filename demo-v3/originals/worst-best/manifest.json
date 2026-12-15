@@ -1,0 +1,408 @@
+{
+ "id": "worst-best",
+ "rec": false,
+ "pics": [
+  {
+   "path": [
+    "rounds",
+    0,
+    "cells",
+    "worst-left",
+    "img"
+   ],
+   "file": "round1-worst-left.png"
+  },
+  {
+   "path": [
+    "rounds",
+    0,
+    "cells",
+    "worst-center",
+    "img"
+   ],
+   "file": "round1-worst-center.png"
+  },
+  {
+   "path": [
+    "rounds",
+    0,
+    "cells",
+    "worst-right",
+    "img"
+   ],
+   "file": "round1-worst-right.png"
+  },
+  {
+   "path": [
+    "rounds",
+    0,
+    "cells",
+    "best-left",
+    "img"
+   ],
+   "file": "round1-best-left.png"
+  },
+  {
+   "path": [
+    "rounds",
+    0,
+    "cells",
+    "best-center",
+    "img"
+   ],
+   "file": "round1-best-center.png"
+  },
+  {
+   "path": [
+    "rounds",
+    0,
+    "cells",
+    "best-right",
+    "img"
+   ],
+   "file": "round1-best-right.png"
+  },
+  {
+   "path": [
+    "rounds",
+    1,
+    "cells",
+    "worst-left",
+    "img"
+   ],
+   "file": "round2-worst-left.png"
+  },
+  {
+   "path": [
+    "rounds",
+    1,
+    "cells",
+    "worst-center",
+    "img"
+   ],
+   "file": "round2-worst-center.png"
+  },
+  {
+   "path": [
+    "rounds",
+    1,
+    "cells",
+    "worst-right",
+    "img"
+   ],
+   "file": "round2-worst-right.png"
+  },
+  {
+   "path": [
+    "rounds",
+    1,
+    "cells",
+    "best-left",
+    "img"
+   ],
+   "file": "round2-best-left.png"
+  },
+  {
+   "path": [
+    "rounds",
+    1,
+    "cells",
+    "best-center",
+    "img"
+   ],
+   "file": "round2-best-center.png"
+  },
+  {
+   "path": [
+    "rounds",
+    1,
+    "cells",
+    "best-right",
+    "img"
+   ],
+   "file": "round2-best-right.png"
+  },
+  {
+   "path": [
+    "rounds",
+    2,
+    "cells",
+    "worst-left",
+    "img"
+   ],
+   "file": "round3-worst-left.png"
+  },
+  {
+   "path": [
+    "rounds",
+    2,
+    "cells",
+    "worst-center",
+    "img"
+   ],
+   "file": "round3-worst-center.png"
+  },
+  {
+   "path": [
+    "rounds",
+    2,
+    "cells",
+    "worst-right",
+    "img"
+   ],
+   "file": "round3-worst-right.png"
+  },
+  {
+   "path": [
+    "rounds",
+    2,
+    "cells",
+    "best-left",
+    "img"
+   ],
+   "file": "round3-best-left.png"
+  },
+  {
+   "path": [
+    "rounds",
+    2,
+    "cells",
+    "best-center",
+    "img"
+   ],
+   "file": "round3-best-center.png"
+  },
+  {
+   "path": [
+    "rounds",
+    2,
+    "cells",
+    "best-right",
+    "img"
+   ],
+   "file": "round3-best-right.png"
+  }
+ ],
+ "script": [
+  "oh I'm so done",
+  "gatekeeping it for all my flashcards",
+  "quizzes and speedruns",
+  "I'm using an ethical AI website called",
+  "TellNoOne.ai",
+  "so you should check it out",
+  "and don't forget to save this video",
+  "for your finals week"
+ ],
+ "heard": [
+  {
+   "text": "oh",
+   "start": 9.2,
+   "end": 9.32272
+  },
+  {
+   "text": "I'm",
+   "start": 9.353399999999999,
+   "end": 9.527253333333332
+  },
+  {
+   "text": "so",
+   "start": 9.557933333333333,
+   "end": 9.680653333333334
+  },
+  {
+   "text": "done",
+   "start": 9.711333333333334,
+   "end": 9.93632
+  },
+  {
+   "text": "gatekeeping",
+   "start": 9.967,
+   "end": 10.470140540540541
+  },
+  {
+   "text": "it",
+   "start": 10.496621621621621,
+   "end": 10.602545945945947
+  },
+  {
+   "text": "for",
+   "start": 10.629027027027027,
+   "end": 10.779086486486486
+  },
+  {
+   "text": "all",
+   "start": 10.805567567567568,
+   "end": 10.955627027027028
+  },
+  {
+   "text": "my",
+   "start": 10.982108108108108,
+   "end": 11.088032432432431
+  },
+  {
+   "text": "flashcards",
+   "start": 11.114513513513513,
+   "end": 11.573518918918918
+  },
+  {
+   "text": "quizzes",
+   "start": 11.6,
+   "end": 11.878947826086957
+  },
+  {
+   "text": "and",
+   "start": 11.901565217391305,
+   "end": 12.029730434782609
+  },
+  {
+   "text": "speed",
+   "start": 12.052347826086956,
+   "end": 12.255904347826087
+  },
+  {
+   "text": "runs",
+   "start": 12.278521739130435,
+   "end": 12.444382608695653
+  },
+  {
+   "text": "I'm",
+   "start": 12.467,
+   "end": 12.699420512820513
+  },
+  {
+   "text": "using",
+   "start": 12.740435897435898,
+   "end": 13.10957435897436
+  },
+  {
+   "text": "an",
+   "start": 13.150589743589745,
+   "end": 13.314651282051281
+  },
+  {
+   "text": "ethical",
+   "start": 13.355666666666666,
+   "end": 13.861523076923076
+  },
+  {
+   "text": "AI",
+   "start": 13.90253846153846,
+   "end": 14.0666
+  },
+  {
+   "text": "website",
+   "start": 14.107615384615384,
+   "end": 14.613471794871794
+  },
+  {
+   "text": "called",
+   "start": 14.654487179487178,
+   "end": 15.091984615384614
+  },
+  {
+   "text": "Tell",
+   "start": 15.133,
+   "end": 15.490499999999999
+  },
+  {
+   "text": "No",
+   "start": 15.53925,
+   "end": 15.73425
+  },
+  {
+   "text": "One",
+   "start": 15.783,
+   "end": 16.05925
+  },
+  {
+   "text": ".ai",
+   "start": 16.108,
+   "end": 16.38425
+  },
+  {
+   "text": "so",
+   "start": 16.433,
+   "end": 16.569355555555557
+  },
+  {
+   "text": "you",
+   "start": 16.603444444444445,
+   "end": 16.796614814814813
+  },
+  {
+   "text": "should",
+   "start": 16.830703703703705,
+   "end": 17.194318518518518
+  },
+  {
+   "text": "check",
+   "start": 17.228407407407406,
+   "end": 17.535207407407405
+  },
+  {
+   "text": "it",
+   "start": 17.569296296296294,
+   "end": 17.70565185185185
+  },
+  {
+   "text": "out",
+   "start": 17.73974074074074,
+   "end": 17.93291111111111
+  },
+  {
+   "text": "and",
+   "start": 17.967,
+   "end": 18.105455555555555
+  },
+  {
+   "text": "don't",
+   "start": 18.12988888888889,
+   "end": 18.349788888888888
+  },
+  {
+   "text": "forget",
+   "start": 18.374222222222222,
+   "end": 18.634844444444443
+  },
+  {
+   "text": "to",
+   "start": 18.659277777777778,
+   "end": 18.75701111111111
+  },
+  {
+   "text": "save",
+   "start": 18.781444444444443,
+   "end": 18.96062222222222
+  },
+  {
+   "text": "this",
+   "start": 18.985055555555554,
+   "end": 19.164233333333332
+  },
+  {
+   "text": "video",
+   "start": 19.188666666666666,
+   "end": 19.408566666666665
+  },
+  {
+   "text": "for",
+   "start": 19.433,
+   "end": 19.59490476190476
+  },
+  {
+   "text": "your",
+   "start": 19.62347619047619,
+   "end": 19.833
+  },
+  {
+   "text": "finals",
+   "start": 19.861571428571427,
+   "end": 20.166333333333334
+  },
+  {
+   "text": "week",
+   "start": 20.194904761904763,
+   "end": 20.40442857142857
+  }
+ ]
+}
