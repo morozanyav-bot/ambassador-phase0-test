@@ -1,0 +1,360 @@
+{
+ "id": "habits-list",
+ "rec": true,
+ "pics": [
+  {
+   "path": [
+    "intro",
+    0,
+    "img"
+   ],
+   "file": "438A3B1B.png"
+  },
+  {
+   "path": [
+    "intro",
+    1,
+    "img"
+   ],
+   "file": "189F432C.png"
+  },
+  {
+   "path": [
+    "intro",
+    2,
+    "img"
+   ],
+   "file": "F2E81A23.png"
+  },
+  {
+   "path": [
+    "intro",
+    3,
+    "img"
+   ],
+   "file": "3CB2F534.png"
+  },
+  {
+   "path": [
+    "intro",
+    4,
+    "img"
+   ],
+   "file": "E291E549.png"
+  },
+  {
+   "path": [
+    "habits",
+    0,
+    "img"
+   ],
+   "file": "88C42EA8.png"
+  },
+  {
+   "path": [
+    "habits",
+    1,
+    "img"
+   ],
+   "file": "E632907C.png"
+  },
+  {
+   "path": [
+    "habits",
+    2,
+    "img"
+   ],
+   "file": "2E3DEAC9.png"
+  },
+  {
+   "path": [
+    "habits",
+    3,
+    "img"
+   ],
+   "file": "5FA44187.png"
+  },
+  {
+   "path": [
+    "habits",
+    4,
+    "img"
+   ],
+   "file": "1054E261.png"
+  }
+ ],
+ "script": [
+  "if this is your dream universities",
+  "here are the 5 study habits",
+  "that you need to stop ignoring",
+  "and the easiest way to put",
+  "all of this into practice is",
+  "TellNoOne.ai",
+  "they've got speedruns",
+  "flashcards and even quizzes",
+  "so you've got to check it out",
+  "and don't forget to save this video"
+ ],
+ "heard": [
+  {
+   "text": "if",
+   "start": 0,
+   "end": 0.14
+  },
+  {
+   "text": "this",
+   "start": 0.2,
+   "end": 0.48
+  },
+  {
+   "text": "is",
+   "start": 0.54,
+   "end": 0.68
+  },
+  {
+   "text": "your",
+   "start": 0.75,
+   "end": 1.02
+  },
+  {
+   "text": "dream",
+   "start": 1.09,
+   "end": 1.43
+  },
+  {
+   "text": "universities",
+   "start": 1.5,
+   "end": 2.31
+  },
+  {
+   "text": "here",
+   "start": 2.4,
+   "end": 2.75
+  },
+  {
+   "text": "are",
+   "start": 2.84,
+   "end": 3.1
+  },
+  {
+   "text": "the",
+   "start": 3.18,
+   "end": 3.45
+  },
+  {
+   "text": "5",
+   "start": 3.53,
+   "end": 3.62
+  },
+  {
+   "text": "study",
+   "start": 3.71,
+   "end": 4.14
+  },
+  {
+   "text": "habits",
+   "start": 4.23,
+   "end": 4.75
+  },
+  {
+   "text": "that",
+   "start": 3.6,
+   "end": 3.99
+  },
+  {
+   "text": "you",
+   "start": 4.09,
+   "end": 4.38
+  },
+  {
+   "text": "need",
+   "start": 4.48,
+   "end": 4.87
+  },
+  {
+   "text": "to",
+   "start": 4.97,
+   "end": 5.17
+  },
+  {
+   "text": "stop",
+   "start": 5.27,
+   "end": 5.66
+  },
+  {
+   "text": "ignoring",
+   "start": 5.76,
+   "end": 6.54
+  },
+  {
+   "text": "and",
+   "start": 10.47,
+   "end": 10.74
+  },
+  {
+   "text": "the",
+   "start": 10.83,
+   "end": 11.1
+  },
+  {
+   "text": "easiest",
+   "start": 11.19,
+   "end": 11.82
+  },
+  {
+   "text": "way",
+   "start": 11.91,
+   "end": 12.18
+  },
+  {
+   "text": "to",
+   "start": 12.27,
+   "end": 12.45
+  },
+  {
+   "text": "put",
+   "start": 12.55,
+   "end": 12.82
+  },
+  {
+   "text": "all",
+   "start": 11.63,
+   "end": 11.77
+  },
+  {
+   "text": "of",
+   "start": 11.81,
+   "end": 11.9
+  },
+  {
+   "text": "this",
+   "start": 11.94,
+   "end": 12.12
+  },
+  {
+   "text": "into",
+   "start": 12.16,
+   "end": 12.34
+  },
+  {
+   "text": "practice",
+   "start": 12.38,
+   "end": 12.74
+  },
+  {
+   "text": "is",
+   "start": 12.78,
+   "end": 12.87
+  },
+  {
+   "text": "TellNoOne.ai",
+   "start": 12.9,
+   "end": 14.75
+  },
+  {
+   "text": "they've",
+   "start": 13.43,
+   "end": 13.9
+  },
+  {
+   "text": "got",
+   "start": 13.97,
+   "end": 14.17
+  },
+  {
+   "text": "speedruns",
+   "start": 14.24,
+   "end": 14.85
+  },
+  {
+   "text": "flashcards",
+   "start": 14.9,
+   "end": 15.6
+  },
+  {
+   "text": "and",
+   "start": 15.67,
+   "end": 15.88
+  },
+  {
+   "text": "even",
+   "start": 15.95,
+   "end": 16.23
+  },
+  {
+   "text": "quizzes",
+   "start": 16.3,
+   "end": 16.79
+  },
+  {
+   "text": "so",
+   "start": 16.87,
+   "end": 16.96
+  },
+  {
+   "text": "you've",
+   "start": 17.01,
+   "end": 17.3
+  },
+  {
+   "text": "got",
+   "start": 17.35,
+   "end": 17.49
+  },
+  {
+   "text": "to",
+   "start": 17.54,
+   "end": 17.63
+  },
+  {
+   "text": "check",
+   "start": 17.68,
+   "end": 17.92
+  },
+  {
+   "text": "it",
+   "start": 17.97,
+   "end": 18.07
+  },
+  {
+   "text": "out",
+   "start": 18.11,
+   "end": 18.26
+  },
+  {
+   "text": "and",
+   "start": 18.3,
+   "end": 18.5
+  },
+  {
+   "text": "don't",
+   "start": 18.57,
+   "end": 18.9
+  },
+  {
+   "text": "forget",
+   "start": 18.96,
+   "end": 19.36
+  },
+  {
+   "text": "to",
+   "start": 19.43,
+   "end": 19.56
+  },
+  {
+   "text": "save",
+   "start": 19.63,
+   "end": 19.89
+  },
+  {
+   "text": "this",
+   "start": 19.96,
+   "end": 20.23
+  },
+  {
+   "text": "video",
+   "start": 20.29,
+   "end": 20.62
+  }
+ ]
+}
